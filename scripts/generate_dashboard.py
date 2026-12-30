@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Generate frameless monochrome SVG assets (dark + light) for ilyemir."""
+"""Generate frameless monochrome SVG assets (dark + light) with embedded IBM Plex Mono Light."""
 
 from __future__ import annotations
 
+import base64
 import html
 import json
 import os
@@ -12,10 +13,11 @@ from pathlib import Path
 
 USERNAME = "ilyemir"
 API_BASE = "https://api.github.com"
-ASSETS_DIR = Path(__file__).resolve().parent.parent / "assets"
+REPO_ROOT = Path(__file__).resolve().parent.parent
+ASSETS_DIR = REPO_ROOT / "assets"
+FONT_PATH = REPO_ROOT / "scripts" / "fonts" / "IBMPlexMono-Light.woff2"
 
-SANS = "'Space Grotesk', 'IBM Plex Sans', 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif"
-MONO = "'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace"
+MONO = "'IBM Plex Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace"
 
 THEMES = {
     "dark": {
@@ -39,6 +41,20 @@ THEMES = {
 
 def esc(value: object) -> str:
     return html.escape(str(value), quote=True)
+
+
+def load_font_style() -> str:
+    b64 = base64.b64encode(FONT_PATH.read_bytes()).decode("ascii")
+    return (
+        "  <style>\n"
+        "    @font-face {\n"
+        "      font-family: 'IBM Plex Mono';\n"
+        f"      src: url(data:font/woff2;base64,{b64}) format('woff2');\n"
+        "      font-weight: 300;\n"
+        "      font-style: normal;\n"
+        "    }\n"
+        "  </style>\n"
+    )
 
 
 def api_get(path: str, token: str | None) -> object:
@@ -82,24 +98,30 @@ def fetch_languages(token: str | None) -> tuple[list[tuple[str, int]], int]:
     return top_langs, total_bytes
 
 
-def build_header(theme_name: str) -> str:
+def build_header(theme_name: str, font_style: str) -> str:
     t = THEMES[theme_name]
     w, h = 760, 96
     return (
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" '
         f'viewBox="0 0 {w} {h}" fill="none">\n'
-        f'  <text x="{w // 2}" y="40" text-anchor="middle" font-family="{SANS}" '
-        f'font-size="34" font-weight="400" letter-spacing="-0.6" fill="{t["title"]}">'
+        f"{font_style}"
+        f'  <text x="{w // 2}" y="41" text-anchor="middle" font-family="{MONO}" '
+        f'font-size="30" font-weight="300" letter-spacing="-0.8" fill="{t["title"]}">'
         f'Emir Alkan</text>\n'
         f'  <text x="{w // 2}" y="66" text-anchor="middle" font-family="{MONO}" '
-        f'font-size="11.5" font-weight="400" letter-spacing="0.8" fill="{t["subtitle"]}">'
+        f'font-size="11.5" font-weight="300" letter-spacing="0.6" fill="{t["subtitle"]}">'
         f'cs @ ankara univ  &#183;  rust, systems &amp; native apps</text>\n'
         f'  <line x1="280" y1="88" x2="480" y2="88" stroke="{t["rule"]}" stroke-width="1"/>\n'
         f'</svg>\n'
     )
 
 
-def build_langs(langs: list[tuple[str, int]], total_bytes: int, theme_name: str) -> str:
+def build_langs(
+    langs: list[tuple[str, int]],
+    total_bytes: int,
+    theme_name: str,
+    font_style: str,
+) -> str:
     t = THEMES[theme_name]
     w, h = 760, 56
     bar_y = 10
@@ -112,7 +134,7 @@ def build_langs(langs: list[tuple[str, int]], total_bytes: int, theme_name: str)
         segments.append(f'  <rect x="0" y="{bar_y}" width="{w}" height="{bar_h}" fill="{t["rule"]}"/>')
         caption_svg = (
             f'  <text x="{w // 2}" y="36" text-anchor="middle" font-family="{MONO}" '
-            f'font-size="11" fill="{t["caption_dim"]}">no language data</text>'
+            f'font-size="11" font-weight="300" fill="{t["caption_dim"]}">no language data</text>'
         )
     else:
         avail_w = w - gap * max(0, n - 1)
@@ -137,7 +159,7 @@ def build_langs(langs: list[tuple[str, int]], total_bytes: int, theme_name: str)
 
         caption_svg = (
             f'  <text x="{w // 2}" y="36" text-anchor="middle" font-family="{MONO}" '
-            f'font-size="11" letter-spacing="0.2">'
+            f'font-size="11" font-weight="300" letter-spacing="0.2">'
             + "".join(tspans)
             + "</text>"
         )
@@ -145,6 +167,7 @@ def build_langs(langs: list[tuple[str, int]], total_bytes: int, theme_name: str)
     return (
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" '
         f'viewBox="0 0 {w} {h}" fill="none">\n'
+        f"{font_style}"
         + "\n".join(segments)
         + "\n"
         + caption_svg
@@ -155,18 +178,19 @@ def build_langs(langs: list[tuple[str, int]], total_bytes: int, theme_name: str)
 def main() -> None:
     token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN") or None
     ASSETS_DIR.mkdir(parents=True, exist_ok=True)
+    font_style = load_font_style()
     langs, total_bytes = fetch_languages(token)
 
     for theme_name in ("dark", "light"):
         (ASSETS_DIR / f"header-{theme_name}.svg").write_text(
-            build_header(theme_name), encoding="utf-8"
+            build_header(theme_name, font_style), encoding="utf-8"
         )
         (ASSETS_DIR / f"langs-{theme_name}.svg").write_text(
-            build_langs(langs, total_bytes, theme_name), encoding="utf-8"
+            build_langs(langs, total_bytes, theme_name, font_style), encoding="utf-8"
         )
 
     summary = ", ".join(f"{k} {(v / total_bytes) * 100:.1f}%" for k, v in langs)
-    print(f"Generated 4 monochrome SVGs in {ASSETS_DIR} ({summary})")
+    print(f"Generated 4 IBM Plex Mono Light SVGs in {ASSETS_DIR} ({summary})")
 
 
 if __name__ == "__main__":
