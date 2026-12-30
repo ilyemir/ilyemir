@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="215" viewBox="0 0 900 215" fill="none">
+  <rect width="900" height="215" fill="#050505"/>
+  <rect x="0.5" y="0.5" width="899" height="214" stroke="#262626" stroke-width="1" fill="none"/>
+  <line x1="448" y1="20" x2="448" y2="195" stroke="#1f1f1f" stroke-width="1"/>
+  <rect x="28" y="23" width="5" height="5" fill="#dc2626"/>
+  <text x="40" y="29" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#a1a1aa" letter-spacing="2">TELEMETRY</text>
+  <text x="420" y="29" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#52525b" letter-spacing="1.2">30D WINDOW</text>
+  <line x1="28" y1="39" x2="420" y2="39" stroke="#1f1f1f" stroke-width="1"/>
+  <line x1="28" y1="90" x2="420" y2="90" stroke="#161618" stroke-width="1"/>
+  <line x1="224" y1="48" x2="224" y2="132" stroke="#161618" stroke-width="1"/>
+  <text x="28" y="60" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#52525b" letter-spacing="1.4">PUBLIC REPOS</text>
+  <text x="28" y="83" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="22" font-weight="700" fill="#fafafa" letter-spacing="-0.4">8</text>
+  <text x="238" y="60" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#52525b" letter-spacing="1.4">RECENT COMMITS</text>
+  <text x="238" y="83" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="22" font-weight="700" fill="#fafafa" letter-spacing="-0.4">13</text>
+  <text x="28" y="108" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#52525b" letter-spacing="1.4">STARS</text>
+  <text x="28" y="131" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="22" font-weight="700" fill="#fafafa" letter-spacing="-0.4">0</text>
+  <text x="238" y="108" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#52525b" letter-spacing="1.4">LAST PUSH</text>
+  <text x="238" y="131" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="16" font-weight="700" fill="#fafafa" letter-spacing="-0.4">2026-12-30</text>
+  <line x1="28" y1="138" x2="420" y2="138" stroke="#161618" stroke-width="1"/>
+  <text x="28" y="155" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#52525b" letter-spacing="1.4">ACTIVITY // 30 DAYS</text>
+  <text x="415" y="155" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#71717a" letter-spacing="1">PEAK: 4</text>
+  <rect x="28" y="191" width="10" height="3" fill="#1f1f1f"/>
+  <rect x="41" y="187" width="10" height="7" fill="#3f3f46"/>
+  <rect x="54" y="191" width="10" height="3" fill="#1f1f1f"/>
+  <rect x="67" y="191" width="10" height="3" fill="#1f1f1f"/>
+  <rect x="80" y="191" width="10" height="3" fill="#1f1f1f"/>
+  <rect x="93" y="166" width="10" height="28" fill="#dc2626"/>
+  <rect x="106" y="191" width="10" height="3" fill="#1f1f1f"/>
+  <rect x="119" y="191" width="10" height="3" fill="#1f1f1f"/>
+  <rect x="132" y="191" width="10" height="3" fill="#1f1f1f"/>
+  <rect x="145" y="191" width="10" height="3" fill="#1f1f1f"/>
+  <rect x="158" y="191" width="10" height="3" fill="#1f1f1f"/>
+  <rect x="171" y="191" width="10" height="3" fill="#1f1f1f"/>
+  <rect x="184" y="191" width="10" height="3" fill="#1f1f1f"/>
+  <rect x="197" y="187" width="10" height="7" fill="#3f3f46"/>
+  <rect x="210" y="191" width="10" height="3" fill="#1f1f1f"/>
+  <rect x="223" y="191" width="10" height="3" fill="#1f1f1f"/>
+  <rect x="236" y="191" width="10" height="3" fill="#1f1f1f"/>
+  <rect x="249" y="191" width="10" height="3" fill="#1f1f1f"/>
+  <rect x="262" y="180" width="10" height="14" fill="#71717a"/>
+  <rect x="275" y="191" width="10" height="3" fill="#1f1f1f"/>
+  <rect x="288" y="180" width="10" height="14" fill="#71717a"/>
+  <rect x="301" y="191" width="10" height="3" fill="#1f1f1f"/>
+  <rect x="314" y="191" width="10" height="3" fill="#1f1f1f"/>
+  <rect x="327" y="187" width="10" height="7" fill="#3f3f46"/>
+  <rect x="340" y="187" width="10" height="7" fill="#3f3f46"/>
+  <rect x="353" y="191" width="10" height="3" fill="#1f1f1f"/>
+  <rect x="366" y="191" width="10" height="3" fill="#1f1f1f"/>
+  <rect x="379" y="187" width="10" height="7" fill="#3f3f46"/>
+  <rect x="392" y="191" width="10" height="3" fill="#1f1f1f"/>
+  <rect x="405" y="191" width="10" height="3" fill="#1f1f1f"/>
+  <rect x="476" y="23" width="5" height="5" fill="#dc2626"/>
+  <text x="488" y="29" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#a1a1aa" letter-spacing="2">LANGUAGES</text>
+  <text x="872" y="29" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#52525b" letter-spacing="1.2">BYTE SHARE</text>
+  <line x1="476" y1="39" x2="872" y2="39" stroke="#1f1f1f" stroke-width="1"/>
+  <rect x="476" y="54" width="203" height="14" fill="#dc2626"/>
+  <rect x="681" y="54" width="98" height="14" fill="#e4e4e7"/>
+  <rect x="781" y="54" width="27" height="14" fill="#a1a1aa"/>
+  <rect x="810" y="54" width="24" height="14" fill="#52525b"/>
+  <rect x="836" y="54" width="23" height="14" fill="#27272a"/>
+  <rect x="861" y="54" width="11" height="14" fill="#1c1c1f"/>
+  <rect x="476" y="85" width="8" height="8" fill="#dc2626"/>
+  <text x="494" y="93" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#e4e4e7">Rust</text>
+  <text x="794" y="93" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#52525b">610.6 KB</text>
+  <text x="872" y="93" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#fafafa">52.6%</text>
+  <rect x="476" y="104" width="8" height="8" fill="#e4e4e7"/>
+  <text x="494" y="112" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#e4e4e7">JavaScript</text>
+  <text x="794" y="112" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#52525b">295.8 KB</text>
+  <text x="872" y="112" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#a1a1aa">25.5%</text>
+  <rect x="476" y="123" width="8" height="8" fill="#a1a1aa"/>
+  <text x="494" y="131" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#e4e4e7">Kotlin</text>
+  <text x="794" y="131" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#52525b">80.3 KB</text>
+  <text x="872" y="131" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#a1a1aa">6.9%</text>
+  <rect x="476" y="142" width="8" height="8" fill="#52525b"/>
+  <text x="494" y="150" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#e4e4e7">HTML</text>
+  <text x="794" y="150" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#52525b">72.1 KB</text>
+  <text x="872" y="150" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#a1a1aa">6.2%</text>
+  <rect x="476" y="161" width="8" height="8" fill="#27272a"/>
+  <text x="494" y="169" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#e4e4e7">CSS</text>
+  <text x="794" y="169" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#52525b">69.0 KB</text>
+  <text x="872" y="169" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#a1a1aa">5.9%</text>
+  <rect x="476" y="180" width="8" height="8" fill="#1c1c1f"/>
+  <text x="494" y="188" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#e4e4e7">Other</text>
+  <text x="794" y="188" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#52525b">33.7 KB</text>
+  <text x="872" y="188" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#a1a1aa">2.9%</text>
+</svg>

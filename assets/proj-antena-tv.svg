@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="444" height="126" viewBox="0 0 444 126" fill="none">
+  <rect width="444" height="126" fill="#050505"/>
+  <rect x="0.5" y="0.5" width="443" height="125" stroke="#262626" stroke-width="1" fill="none"/>
+  <rect x="0" y="0" width="3" height="126" fill="#dc2626"/>
+  <text x="22" y="31" font-family="'Space Grotesk', 'IBM Plex Sans', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#fafafa" letter-spacing="-0.3">antena-tv</text>
+  <text x="422" y="30" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#a1a1aa" letter-spacing="1.2">[KOTLIN]</text>
+  <text x="22" y="57" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#a1a1aa">Native Android TV IPTV client powered by</text>
+  <text x="22" y="74" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#a1a1aa">Media3 ExoPlayer for Xiaomi Mi Box.</text>
+  <line x1="22" y1="93" x2="422" y2="93" stroke="#1f1f1f" stroke-width="1"/>
+  <rect x="22" y="106" width="4" height="4" fill="#dc2626"/>
+  <text x="32" y="112" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#71717a" letter-spacing="0.9">PUSHED 2026-12-21  /  STARS 0  /  ACTIVE</text>
+  <text x="422" y="112" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#52525b" letter-spacing="1">OPEN -&gt;</text>
+</svg>
