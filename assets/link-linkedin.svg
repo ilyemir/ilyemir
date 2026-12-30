@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="219" height="38" viewBox="0 0 219 38" fill="none">
-  <rect width="219" height="38" fill="#0a0a0a"/>
-  <rect x="0.5" y="0.5" width="218" height="37" stroke="#262626" stroke-width="1" fill="none"/>
-  <rect x="0" y="0" width="2" height="38" fill="#dc2626"/>
-  <text x="109" y="23" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.6"><tspan fill="#dc2626">// </tspan><tspan fill="#e4e4e7">LINKEDIN</tspan></text>
-</svg>

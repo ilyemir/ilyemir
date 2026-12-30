@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="56" viewBox="0 0 760 56" fill="none">
+  <rect x="0" y="10" width="393" height="5" fill="#fafafa"/>
+  <rect x="395" y="10" width="191" height="5" fill="#a1a1aa"/>
+  <rect x="588" y="10" width="52" height="5" fill="#71717a"/>
+  <rect x="642" y="10" width="47" height="5" fill="#52525b"/>
+  <rect x="691" y="10" width="45" height="5" fill="#3f3f46"/>
+  <rect x="738" y="10" width="22" height="5" fill="#27272a"/>
+  <text x="380" y="36" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing="0.2"><tspan fill="#fafafa">Rust 52.6%</tspan><tspan fill="#52525b">  &#183;  </tspan><tspan fill="#a1a1aa">JavaScript 25.5%</tspan><tspan fill="#52525b">  &#183;  </tspan><tspan fill="#a1a1aa">Kotlin 6.9%</tspan><tspan fill="#52525b">  &#183;  </tspan><tspan fill="#a1a1aa">HTML 6.2%</tspan><tspan fill="#52525b">  &#183;  </tspan><tspan fill="#a1a1aa">CSS 5.9%</tspan><tspan fill="#52525b">  &#183;  </tspan><tspan fill="#a1a1aa">Other 2.9%</tspan></text>
+</svg>
