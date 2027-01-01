@@ -20,7 +20,7 @@
 
 | Project | Stack | Description |
 | :--- | :--- | :--- |
-| [vigil](https://github.com/ilyemir/vigil) | `Blood` | Study chronometer with five pixel-art worlds, Flowmodoro engine, procedural DSP mixer, and Braille TUI. |
+| [kvel](https://github.com/ilyemir/kvel) | `Blood` `C` | Minimalist pixel-art study timer with seven worlds, Flowmodoro/Pomodoro modes, 4-stem ambient mixer, Auto-DND, and AFK protection. |
 | [feather-doc](https://github.com/ilyemir/feather-doc) | `Rust` `Tauri` `JS` | Zero-bloat desktop reader and editor for DOCX, PPTX, and PDF files on Linux. |
 | [antena-tv](https://github.com/ilyemir/antena-tv) | `Kotlin` `Media3` | Native Android TV IPTV client built with ExoPlayer for Xiaomi Mi Box. |
 | [hearthhour](https://github.com/ilyemir/hearthhour) | `Rust` | Minimal pixel-art focus timer designed to stay light on CPU. |
@@ -29,7 +29,7 @@
 
 ### Stack
 
-- **Languages** &mdash; Rust, C, Kotlin, JavaScript, HTML/CSS
+- **Languages** &mdash; Rust, C, Blood, Kotlin, JavaScript, HTML/CSS
 - **Focus** &mdash; Desktop &amp; native tooling, Linux environments, Web AppSec (Burp Suite, IDOR, XSS)
 - **Environment** &mdash; Ubuntu, Zsh, Cargo, Tauri, ADB
 
